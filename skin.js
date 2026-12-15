@@ -1,7 +1,7 @@
 // Garden Gnome Software - Skin
 // Pano2VR 8.0.7/22707
 // Filename: Ostec_Skin.ggsk
-// Generated 2026-11-20T11:46:34Z
+// Generated 2026-12-15T08:35:02Z
 
 function pano2vrSkin(player,base) {
 	player.addVariable('vis_sounds_splashscreen', 2, false, { ignoreInState: 1  });
