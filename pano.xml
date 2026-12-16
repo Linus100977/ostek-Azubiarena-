@@ -181,7 +181,6 @@
       <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
     </view>
     <hotspots>
-      <hotspot description="" id="Point01" pan="111.23" skinid="ht_info" target="" tilt="-33.59" title="" url=""/>
       <hotspot description="" id="Point03" pan="163.39" skinid="ht_video_file" target="" tilt="-10.81" title="" url="media/Kies.mp4"/>
       <hotspot description="Hier befindet sich das Materiallager, in dem die Azubis Steine und andere Materialien für ihre praktischen Arbeiten finden." id="Point04" pan="156.18" skinid="ht_info" target="" tilt="-2.07" title="Materiallager" url=""/>
       <hotspot description="" id="Point05" pan="-159.03" skinid="ht_video_file" target="" tilt="-6.52" title="" url="media/Rohre und andere.mp4"/>
