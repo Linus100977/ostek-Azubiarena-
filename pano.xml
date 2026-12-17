@@ -94,7 +94,7 @@
       <hotspot description="" distance="14.9183" id="Point07" pan="149.66" skinid="ht_node" target="-151.0/-4.8/100.0" tilt="-7" title="DCIM\Camera01\IMG_20261008_121144_00_214.ins" url="{node4}"/>
       <hotspot description="" id="Point08" pan="-155.76" skinid="ht_video_file" target="" tilt="-18.88" title="" url="media/Kies.mp4"/>
       <hotspot description="" distance="14.9183" id="Point10" pan="-175.81" skinid="ht_node" target="35.8/-2.1/100.0" tilt="-3.8" title="DCIM\Camera01\IMG_20261008_121224_00_215.ins" url="{node5}"/>
-      <hotspot description="" id="Point11" pan="-179.91" skinid="ht_video_file" target="" tilt="-6.35" title="" url="media/Rohre und andere.mp4"/>
+      <hotspot description="" id="Point11" pan="-179.91" skinid="ht_video_file" target="" tilt="-6.35" title="" url="media/Rohre-und-andere-Tonkorrektur.mp4"/>
       <hotspot description="" distance="10.0532" id="Point13" pan="-127.8" skinid="ht_node" target="-25.3/2.3/100.0" tilt="-6.01" title="DCIM\Camera01\IMG_20261008_121351_00_217.ins" url="{node7}"/>
     </hotspots>
     <media/>
@@ -125,7 +125,7 @@
       <hotspot description="" distance="12.9559" id="Point08" pan="20.45" skinid="ht_node" target="70.4/4.8/100.0" tilt="-10.71" title="DCIM\Camera01\IMG_20261008_121113_00_213.ins" url="{node3}"/>
       <hotspot description="" distance="10.0532" id="Point09" pan="55.15" skinid="ht_node" target="-11.8/-0.7/100.0" tilt="-6.55" title="DCIM\Camera01\IMG_20261008_121351_00_217.ins" url="{node7}"/>
       <hotspot description="" id="Point11" pan="-13.48" skinid="ht_video_file" target="" tilt="-22.19" title="" url="media/Kies.mp4"/>
-      <hotspot description="" id="Point13" pan="-10.58" skinid="ht_video_file" target="" tilt="-6.58" title="" url="media/IMG_1171.mp4"/>
+      <hotspot description="" id="Point13" pan="-10.58" skinid="ht_video_file" target="" tilt="-6.58" title="" url="media/IMG_1171-Tonkorrektur.mp4"/>
     </hotspots>
     <media/>
     <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
@@ -155,7 +155,7 @@
       <hotspot description="Hier befindet sich das Materiallager, in dem die Azubis Steine und andere Materialien für ihre praktischen Arbeiten finden." id="Point08" pan="-72.58" skinid="ht_info" target="" tilt="-4.6" title="Materiallager" url=""/>
       <hotspot description="Wenn es auf dem Übungsgelände praktisch wird, kommt der Inhalt dieser silbernen Metallkiste zum Einsatz. Hier lagert das Werkzeug, mit dem die Auszubildenden ihre Übungen durchführen und die gelernten Arbeitsschritte selbst ausprobieren." id="Point09" pan="-139.91" skinid="ht_info" target="" tilt="-4.67" title="Werkzeugkiste" url=""/>
       <hotspot description="Hier befindet sich das Materiallager, in dem die Azubis Steine und andere Materialien für ihre praktischen Arbeiten finden." id="Point10" pan="-123.64" skinid="ht_info" target="" tilt="-5.1" title="Materiallager" url=""/>
-      <hotspot description="" id="Point12" pan="9.19" skinid="ht_video_file" target="" tilt="-11.98" title="" url="media/Rohre und andere.mp4"/>
+      <hotspot description="" id="Point12" pan="9.19" skinid="ht_video_file" target="" tilt="-11.98" title="" url="media/Rohre-und-andere-Tonkorrektur.mp4"/>
       <hotspot description="" id="Point13" pan="-77.14" skinid="ht_video_file" target="" tilt="-9.41" title="" url="media/IMG_1164.mp4"/>
       <hotspot description="" id="Point14" pan="-86.76" skinid="ht_video_file" target="" tilt="-24.28" title="" url="media/Kies.mp4"/>
       <hotspot description="" distance="5.84548" id="Point15" pan="171.58" skinid="ht_node" target="-126.4/4.0/100.0" tilt="-5.03" title="DCIM\Camera01\IMG_20261008_121431_00_218.ins" url="{node8}"/>
@@ -183,7 +183,7 @@
     <hotspots>
       <hotspot description="" id="Point03" pan="163.39" skinid="ht_video_file" target="" tilt="-10.81" title="" url="media/Kies.mp4"/>
       <hotspot description="Hier befindet sich das Materiallager, in dem die Azubis Steine und andere Materialien für ihre praktischen Arbeiten finden." id="Point04" pan="156.18" skinid="ht_info" target="" tilt="-2.07" title="Materiallager" url=""/>
-      <hotspot description="" id="Point05" pan="-159.03" skinid="ht_video_file" target="" tilt="-6.52" title="" url="media/Rohre und andere.mp4"/>
+      <hotspot description="" id="Point05" pan="-159.03" skinid="ht_video_file" target="" tilt="-6.52" title="" url="media/Rohre-und-andere-Tonkorrektur.mp4"/>
       <hotspot description="" distance="8.38401" id="Point07" pan="179.77" skinid="ht_node" target="-35.0/4.7/100.0" tilt="-15.52" title="DCIM\Camera01\IMG_20261008_121113_00_213.ins" url="{node3}"/>
       <hotspot description="" distance="15.5884" id="Point08" pan="-141.5" skinid="ht_node" target="-5.9/-1.1/100.0" tilt="-5.58" title="DCIM\Camera01\IMG_20261008_121224_00_215.ins" url="{node5}"/>
       <hotspot description="" distance="15.5884" id="Point09" pan="-171.35" skinid="ht_node" target="-180.0/-2.9/100.0" tilt="-4.77" title="DCIM\Camera01\IMG_20261008_121144_00_214.ins" url="{node4}"/>
@@ -222,7 +222,7 @@
       <hotspot description="" distance="14.9183" id="Point09" pan="36.76" skinid="ht_node" target="160.5/0.8/100.0" tilt="-9.01" title="DCIM\Camera01\IMG_20261008_121039_00_212.ins" url="{node2}"/>
       <hotspot description="" distance="27.8399" id="Point10" pan="59.36" skinid="ht_node" target="-114.6/-0.3/96.9" tilt="-3.76" title="DCIM\Camera01\IMG_20261008_122447_00_223.ins" url="{node10}"/>
       <hotspot description="" id="Point11" pan="-73.4" skinid="ht_node" target="71.9/1.1/100.0" tilt="-13.04" title="DCIM\Camera01\IMG_20261008_121224_00_215.ins" url="{node5}"/>
-      <hotspot description="" id="Point12" pan="-52.53" skinid="ht_video_file" target="" tilt="-20.55" title="" url="media/Rohre und andere.mp4"/>
+      <hotspot description="" id="Point12" pan="-52.53" skinid="ht_video_file" target="" tilt="-20.55" title="" url="media/Rohre-und-andere-Tonkorrektur.mp4"/>
       <hotspot description="" id="Point13" pan="-38.85" skinid="ht_node" target="75.4/5.0/100.0" tilt="-7.17" title="DCIM\Camera01\IMG_20261008_121313_00_216.ins" url="{node6}"/>
       <hotspot description="" distance="1.94873" id="Point14" pan="-49.81" skinid="ht_node" target="-142.6/2.1/100.0" tilt="-5.92" title="DCIM\Camera01\IMG_20261008_121530_00_219.ins" url="{node9}"/>
       <hotspot description="" distance="8.38401" id="Point15" pan="-8.32" skinid="ht_node" target="149.4/2.2/100.0" tilt="-12.3" title="DCIM\Camera01\IMG_20261008_121113_00_213.ins" url="{node3}"/>
@@ -246,7 +246,7 @@
       <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="0" tilt="90"/>
     </view>
     <hotspots>
-      <hotspot description="" id="Point01" pan="-148.52" skinid="ht_video_file" target="" tilt="-30.99" title="" url="media/IMG_1171.mp4"/>
+      <hotspot description="" id="Point01" pan="-148.52" skinid="ht_video_file" target="" tilt="-30.99" title="" url="media/IMG_1171-Tonkorrektur.mp4"/>
       <hotspot description="" id="Point02" pan="-121.08" skinid="ht_node" target="121.5/-7.5/100.0" tilt="-11.48" title="DCIM\Camera01\IMG_20261008_121144_00_214.ins" url="{node4}"/>
       <hotspot description="" distance="8.38401" id="Point03" pan="168.39" skinid="ht_node" target="-143.5/4.2/100.0" tilt="-12.63" title="DCIM\Camera01\IMG_20261008_121113_00_213.ins" url="{node3}"/>
       <hotspot description="" id="Point04" pan="115.38" skinid="ht_node" target="96.3/-2.8/100.0" tilt="-11.18" title="DCIM\Camera01\IMG_20261008_121313_00_216.ins" url="{node6}"/>
@@ -284,7 +284,7 @@
       <hotspot description="" distance="8.38401" id="Point04" pan="-147.32" skinid="ht_node" target="-75.3/-1.4/100.0" tilt="-10.78" title="DCIM\Camera01\IMG_20261008_121113_00_213.ins" url="{node3}"/>
       <hotspot description="" distance="15.5884" id="Point05" pan="162.26" skinid="ht_node" target="83.8/0.4/100.0" tilt="-13.17" title="DCIM\Camera01\IMG_20261008_121351_00_217.ins" url="{node7}"/>
       <hotspot description="" distance="13.9851" id="Point06" pan="127.49" skinid="ht_node" target="-94.2/0.3/100.0" tilt="-4.56" title="DCIM\Camera01\IMG_20261008_121431_00_218.ins" url="{node8}"/>
-      <hotspot description="" id="Point08" pan="-115" skinid="ht_video_file" target="" tilt="-8.05" title="" url="media/Rohre und andere.mp4"/>
+      <hotspot description="" id="Point08" pan="-115" skinid="ht_video_file" target="" tilt="-8.05" title="" url="media/Rohre-und-andere-Tonkorrektur.mp4"/>
       <hotspot description="" id="Point09" pan="113.08" skinid="ht_video_file" target="" tilt="-5.04" title="" url="media/Steinflaeche.mp4"/>
       <hotspot description="" id="Point10" pan="-16.18" skinid="ht_video_file" target="" tilt="-5.48" title="" url="media/Bagger.mp4"/>
       <hotspot description="" id="Point07" pan="90.25" skinid="ht_video_file" target="" tilt="-4.82" title="" url="media/Steinmauer.mp4"/>
@@ -335,7 +335,7 @@
       <hotspot description="" distance="6.61147" id="Point03" pan="22.05" skinid="ht_node" target="-86.8/1.6/100.0" tilt="-6.35" title="DCIM\Camera01\IMG_20261008_121113_00_213.ins" url="{node3}"/>
       <hotspot description="" distance="1.94873" id="Point04" pan="62.74" skinid="ht_node" target="-83.8/3.4/100.0" tilt="-5.95" title="DCIM\Camera01\IMG_20261008_121224_00_215.ins" url="{node5}"/>
       <hotspot description="" distance="1.94873" id="Point05" pan="46.96" skinid="ht_node" target="123.7/2.5/100.0" tilt="-3.62" title="DCIM\Camera01\IMG_20261008_121144_00_214.ins" url="{node4}"/>
-      <hotspot description="" id="Point06" pan="49.76" skinid="ht_video_file" target="" tilt="-5.86" title="" url="media/Rohre und andere.mp4"/>
+      <hotspot description="" id="Point06" pan="49.76" skinid="ht_video_file" target="" tilt="-5.86" title="" url="media/Rohre-und-andere-Tonkorrektur.mp4"/>
       <hotspot description="" id="Point08" pan="-56.11" skinid="ht_video_file" target="" tilt="-5.81" title="" url="media/Steinflaeche.mp4"/>
       <hotspot description="" distance="12.0922" id="Point09" pan="-40.05" skinid="ht_node" target="-62.1/-2.1/100.0" tilt="-5.42" title="DCIM\Camera01\IMG_20261008_121431_00_218.ins" url="{node8}"/>
       <hotspot description="" distance="1.94873" id="Point10" pan="2.33" skinid="ht_node" target="-161.7/1.0/100.0" tilt="-26.07" title="DCIM\Camera01\IMG_20261008_121313_00_216.ins" url="{node6}"/>
